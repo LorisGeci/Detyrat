@@ -1,0 +1,11 @@
+div
+{
+    background-color: aqua;
+     padding:10px 20px 10px;
+     width: 250px;
+     border-color: green;
+}
+body{
+    background: url(cat-cat-dance.gif);
+    background-size: cover;
+}
